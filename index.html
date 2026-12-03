@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f3ff">
+  <meta name="description" content="Mi mundo digital: un espacio para compartir ideas, proyectos y cosas que me inspiran.">
+  <title>Mi mundo digital</title>
+  <style>
+    :root { color-scheme: light; --ink: #20213a; --muted: #666980; --violet: #6752d5; --paper: #fff; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: var(--ink); background: radial-gradient(ellipse at 15% 15%, #e8e2ff 0, transparent 38%), radial-gradient(ellipse at 90% 80%, #dff6f1 0, transparent 38%), #f8f7fc; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    header { max-width: 1080px; margin: auto; padding: 28px 6vw; display: flex; justify-content: space-between; align-items: center; gap: 20px; }
+    .brand { font-weight: 750; letter-spacing: -.03em; }
+    nav { display: flex; gap: 22px; flex-wrap: wrap; }
+    nav a { color: var(--muted); text-decoration: none; font-size: .95rem; }
+    nav a:hover { color: var(--violet); }
+    main { max-width: 1080px; margin: auto; padding: 8vh 6vw 10vh; }
+    .hero { max-width: 760px; padding: 8vh 0 7vh; }
+    .eyebrow { color: var(--violet); font-size: .8rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
+    h1 { margin: 14px 0 18px; max-width: 700px; font-size: clamp(3rem, 8vw, 6.4rem); line-height: .99; letter-spacing: -.07em; }
+    .intro { max-width: 580px; color: var(--muted); font-size: clamp(1.05rem, 2vw, 1.25rem); }
+    .button { display: inline-block; margin-top: 20px; padding: 12px 20px; border-radius: 999px; background: var(--violet); color: white; text-decoration: none; font-weight: 650; box-shadow: 0 8px 22px #6752d533; }
+    .cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .card { min-height: 180px; padding: 24px; border: 1px solid #e8e6ef; border-radius: 22px; background: #ffffffc9; }
+    .card span { font-size: 1.5rem; }
+    h2 { margin: 10px 0 5px; font-size: 1.15rem; }
+    .card p { margin: 0; color: var(--muted); font-size: .95rem; }
+    footer { max-width: 1080px; margin: auto; padding: 24px 6vw 38px; color: var(--muted); font-size: .9rem; }
+    @media (max-width: 700px) { header { align-items: flex-start; flex-direction: column; } nav { gap: 16px; } main { padding-top: 3vh; } .cards { grid-template-columns: 1fr; } .card { min-height: auto; } }
+  </style>
+</head>
+<body>
+  <header>
+    <div class="brand">Mi mundo digital</div>
+    <nav aria-label="Navegación principal">
+      <a href="#sobre-mi">Sobre mí</a>
+      <a href="#ideas">Mis ideas</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+  <main>
+    <section class="hero" id="sobre-mi">
+      <div class="eyebrow">Hola, qué bueno que estás aquí</div>
+      <h1>Mi mundo digital</h1>
+      <p class="intro">Un espacio propio para compartir lo que hago, lo que aprendo y las ideas que me inspiran. Este es el comienzo.</p>
+      <a class="button" href="#ideas">Explora mi espacio <span aria-hidden="true">↘</span></a>
+    </section>
+    <section class="cards" id="ideas" aria-label="Secciones">
+      <article class="card"><span aria-hidden="true">✦</span><h2>Sobre mí</h2><p>Unas palabras para presentarme y contar qué me mueve.</p></article>
+      <article class="card"><span aria-hidden="true">◈</span><h2>Mis proyectos</h2><p>Ideas, trabajos y cosas que voy creando por el camino.</p></article>
+      <article class="card" id="contacto"><span aria-hidden="true">↗</span><h2>Contacto</h2><p>Pronto añadiré aquí la mejor forma de encontrarme.</p></article>
+    </section>
+  </main>
+  <footer>Hecho con cariño · <span id="year"></span> Mi mundo digital</footer>
+  <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
