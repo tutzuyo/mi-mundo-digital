@@ -3,51 +3,60 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#f6f3ff">
+  <meta name="theme-color" content="#080d1a">
   <meta name="description" content="Proyectos de robótica e impresión 3D de Mi mundo digital.">
   <title>Mis proyectos · Mi mundo digital</title>
   <style>
-    :root { color-scheme: light; --ink: #20213a; --muted: #666980; --violet: #6752d5; }
+    :root { color-scheme: dark; --bg: #080d1a; --panel: #101a2b; --ink: #eef5ff; --muted: #9aaec4; --cyan: #54e6e1; --violet: #9d8aff; --line: #27374c; }
     * { box-sizing: border-box; }
-    body { margin: 0; min-height: 100vh; color: var(--ink); background: radial-gradient(ellipse at 15% 15%, #e8e2ff 0, transparent 38%), radial-gradient(ellipse at 90% 80%, #dff6f1 0, transparent 38%), #f8f7fc; font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
-    header, main, footer { max-width: 1080px; margin: auto; padding-left: 6vw; padding-right: 6vw; }
-    header { padding-top: 28px; padding-bottom: 28px; }
-    .brand { color: var(--ink); font-weight: 750; letter-spacing: -.03em; text-decoration: none; }
-    main { padding-top: 8vh; padding-bottom: 10vh; }
-    .eyebrow { color: var(--violet); font-size: .8rem; font-weight: 750; letter-spacing: .14em; text-transform: uppercase; }
-    h1 { margin: 14px 0 18px; font-size: clamp(2.7rem, 7vw, 5rem); line-height: 1; letter-spacing: -.06em; }
-    .intro { max-width: 580px; color: var(--muted); font-size: 1.15rem; }
+    body { margin: 0; min-height: 100vh; color: var(--ink); background: radial-gradient(ellipse at 74% 15%, #153348 0, transparent 34%), radial-gradient(ellipse at 18% 68%, #171a39 0, transparent 38%), var(--bg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body::before { position: fixed; inset: 0; z-index: -1; background-image: linear-gradient(#9bb6d008 1px, transparent 1px), linear-gradient(90deg, #9bb6d008 1px, transparent 1px); background-size: 46px 46px; content: ""; }
+    header, main, footer { width: min(1120px, 100%); margin: auto; padding-left: 6vw; padding-right: 6vw; }
+    header { padding-top: 26px; padding-bottom: 26px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 750; text-decoration: none; }
+    .brand-mark { width: 29px; height: 29px; display: grid; place-items: center; border: 1px solid #54e6e177; border-radius: 9px; color: var(--cyan); font-size: .82rem; }
+    main { padding-top: 7vh; padding-bottom: 10vh; }
+    .eyebrow { color: var(--cyan); font-size: .75rem; font-weight: 750; letter-spacing: .17em; text-transform: uppercase; }
+    h1 { margin: 14px 0 18px; font-size: clamp(2.8rem, 7vw, 5.6rem); line-height: .98; letter-spacing: -.07em; }
+    h1 span { color: transparent; background: linear-gradient(100deg, var(--cyan), #86bfff 55%, var(--violet)); background-clip: text; -webkit-background-clip: text; }
+    .intro { max-width: 580px; color: var(--muted); font-size: 1.12rem; }
     .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 42px; }
-    .card { min-height: 210px; padding: 28px; border: 1px solid #e8e6ef; border-radius: 22px; background: #ffffffc9; }
-    .icon { font-size: 1.8rem; }
-    h2 { margin: 10px 0 6px; font-size: 1.45rem; }
-    .card p { margin: 0 0 18px; color: var(--muted); }
-    .download-link { display: inline-block; padding: 10px 16px; border-radius: 999px; background: var(--violet); color: white; font-weight: 650; text-decoration: none; }
-    .download-link:hover { background: #5140b8; }
-    footer { padding-top: 24px; padding-bottom: 38px; color: var(--muted); font-size: .9rem; }
-    @media (max-width: 700px) { main { padding-top: 4vh; } .cards { grid-template-columns: 1fr; } }
+    .card { position: relative; min-height: 260px; padding: 28px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, #111c2c, #0c1421); box-shadow: 0 20px 55px #0003; transition: transform .2s ease, border-color .2s ease; }
+    .card:hover { transform: translateY(-4px); border-color: #54e6e16b; }
+    .card::after { position: absolute; top: -50px; right: -40px; width: 180px; height: 180px; border: 1px solid #54e6e122; border-radius: 50%; box-shadow: 0 0 0 18px #54e6e108, 0 0 0 38px #54e6e105; content: ""; }
+    .project-icon { position: relative; z-index: 1; width: 50px; height: 50px; display: grid; place-items: center; border: 1px solid #54e6e155; border-radius: 14px; background: #54e6e110; color: var(--cyan); font-size: 1.55rem; }
+    h2 { position: relative; z-index: 1; margin: 24px 0 7px; font-size: 1.5rem; letter-spacing: -.04em; }
+    .card p { position: relative; z-index: 1; max-width: 420px; margin: 0 0 20px; color: var(--muted); }
+    .download-link { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 9px; padding: 10px 15px; border: 1px solid #54e6e177; border-radius: 9px; background: #54e6e118; color: var(--cyan); font-weight: 700; text-decoration: none; transition: background .2s ease; }
+    .download-link:hover { background: #54e6e12b; }
+    .status { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 8px; color: #a7b9cd; font-size: .82rem; }
+    .status::before { width: 7px; height: 7px; border-radius: 50%; background: var(--violet); box-shadow: 0 0 12px var(--violet); content: ""; }
+    footer { padding-top: 24px; padding-bottom: 38px; border-top: 1px solid #ffffff12; color: #73869d; font-size: .85rem; }
+    @media (max-width: 700px) { main { padding-top: 4vh; } .cards { grid-template-columns: 1fr; } .card { min-height: 225px; } }
+    @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; } }
   </style>
 </head>
 <body>
-  <header><a class="brand" href="index.html">← Mi mundo digital</a></header>
+  <header><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>Mi mundo digital</a></header>
   <main>
-    <div class="eyebrow">Lo que estoy creando</div>
-    <h1>Mis proyectos</h1>
-    <p class="intro">Una colección de proyectos de robótica e impresión 3D.</p>
+    <div class="eyebrow">Proyectos · 01—02</div>
+    <h1>Ideas en <span>construcción.</span></h1>
+    <p class="intro">Robótica e impresión 3D: proyectos para aprender, probar y crear.</p>
     <section class="cards" aria-label="Proyectos">
       <article class="card">
-        <div class="icon" aria-hidden="true">🤖</div>
+        <div class="project-icon" aria-hidden="true">⌘</div>
         <h2>Robótica</h2>
-        <p>Proyecto de robótica para descargar.</p>
-        <a class="download-link" href="baixell.ubp" download>Descargar proyecto (.ubp) ↓</a>
+        <p>Proyecto de robótica listo para descargar.</p>
+        <a class="download-link" href="baixell.ubp" download>Descargar archivo <span aria-hidden="true">↓</span></a>
       </article>
       <article class="card">
-        <div class="icon" aria-hidden="true">🖨️</div>
+        <div class="project-icon" aria-hidden="true">▦</div>
         <h2>Anycubic Cobra X</h2>
-        <p>Impresión 3D. Pronto añadiré aquí los archivos y detalles de este proyecto.</p>
+        <p>Impresión 3D. Aquí reuniré archivos, diseños y detalles de este proyecto.</p>
+        <span class="status">Próximamente</span>
       </article>
     </section>
   </main>
-  <footer>Mi mundo digital</footer>
+  <footer>Mi mundo digital · Tecnología creativa</footer>
 </body>
 </html>
