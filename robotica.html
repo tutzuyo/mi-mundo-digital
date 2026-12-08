@@ -28,9 +28,12 @@
     .file-info { margin: 0; color: var(--muted); font-size: .92rem; }
     .download-link { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid #54e6e177; border-radius: 9px; background: #54e6e118; color: var(--cyan); font-size: .9rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
     .download-link:hover { background: #54e6e12b; }
+    .file-actions { position: relative; z-index: 1; display: flex; flex-wrap: wrap; justify-content: flex-end; gap: 10px; }
+    .official-link { border-color: #9d8aff77; background: #9d8aff14; color: #c1b6ff; }
+    .official-link:hover { background: #9d8aff2b; }
     .note { max-width: 850px; margin-top: 22px; color: #8296ad; font-size: .88rem; }
     footer { padding-top: 24px; padding-bottom: 38px; border-top: 1px solid #ffffff12; color: #73869d; font-size: .85rem; }
-    @media (max-width: 650px) { main { padding-top: 4vh; } .file-card { grid-template-columns: auto 1fr; gap: 14px; } .download-link { grid-column: 1 / -1; justify-content: center; } }
+    @media (max-width: 650px) { main { padding-top: 4vh; } .file-card { grid-template-columns: auto 1fr; gap: 14px; } .file-actions { grid-column: 1 / -1; justify-content: flex-start; } .download-link { justify-content: center; } }
   </style>
 </head>
 <body>
@@ -47,7 +50,10 @@
           <p class="file-meta">vaixell.ubp · PROYECTO</p>
           <p class="file-info">Proyecto UBP con secuencias que mueven un servomotor a distintos ángulos. Ábrelo con la aplicación compatible para ver o editar el programa.</p>
         </div>
-        <a class="download-link" href="vaixell.ubp" download>Descargar vaixell.ubp <span aria-hidden="true">↓</span></a>
+        <div class="file-actions">
+          <a class="download-link" href="vaixell.ubp" download>Descargar vaixell.ubp <span aria-hidden="true">↓</span></a>
+          <a class="download-link official-link" href="https://wiki.kidsbits.cc/projects/KidsBlock/en/latest/download/" target="_blank" rel="noopener">Descargar KidsBlock <span aria-hidden="true">↗</span></a>
+        </div>
       </article>
     </section>
     <p class="note">Los archivos nuevos de robótica se añadirán aquí con una breve explicación.</p>
