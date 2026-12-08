@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#080d1a">
+  <meta name="description" content="Archivos descargables de los proyectos de robótica de Mi mundo digital.">
+  <title>Robótica · Mi mundo digital</title>
+  <style>
+    :root { color-scheme: dark; --bg: #080d1a; --ink: #eef5ff; --muted: #9aaec4; --cyan: #54e6e1; --violet: #9d8aff; --line: #27374c; }
+    * { box-sizing: border-box; }
+    body { margin: 0; min-height: 100vh; color: var(--ink); background: radial-gradient(ellipse at 74% 15%, #153348 0, transparent 34%), radial-gradient(ellipse at 18% 68%, #171a39 0, transparent 38%), var(--bg); font: 16px/1.6 system-ui, -apple-system, "Segoe UI", sans-serif; }
+    body::before { position: fixed; inset: 0; z-index: -1; background-image: linear-gradient(#9bb6d008 1px, transparent 1px), linear-gradient(90deg, #9bb6d008 1px, transparent 1px); background-size: 46px 46px; content: ""; }
+    header, main, footer { width: min(1120px, 100%); margin: auto; padding-left: 6vw; padding-right: 6vw; }
+    header { padding-top: 26px; padding-bottom: 26px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; color: var(--ink); font-weight: 750; text-decoration: none; }
+    .brand-mark { width: 29px; height: 29px; display: grid; place-items: center; border: 1px solid #54e6e177; border-radius: 9px; color: var(--cyan); font-size: .82rem; }
+    main { padding-top: 7vh; padding-bottom: 10vh; }
+    .eyebrow { color: var(--cyan); font-size: .75rem; font-weight: 750; letter-spacing: .17em; text-transform: uppercase; }
+    h1 { margin: 14px 0 18px; font-size: clamp(2.8rem, 7vw, 5.6rem); line-height: .98; letter-spacing: -.07em; }
+    h1 span { color: transparent; background: linear-gradient(100deg, var(--cyan), #86bfff 55%, var(--violet)); background-clip: text; -webkit-background-clip: text; }
+    .intro { max-width: 650px; color: var(--muted); font-size: 1.12rem; }
+    .file-list { display: grid; gap: 16px; max-width: 850px; margin-top: 40px; }
+    .file-card { display: grid; grid-template-columns: auto 1fr auto; align-items: center; gap: 20px; padding: 22px; border: 1px solid var(--line); border-radius: 16px; background: linear-gradient(145deg, #111c2c, #0c1421); box-shadow: 0 20px 55px #0003; }
+    .file-icon { width: 48px; height: 48px; display: grid; place-items: center; border: 1px solid #54e6e155; border-radius: 13px; background: #54e6e110; color: var(--cyan); font-size: 1.4rem; }
+    h2 { margin: 0 0 4px; font-size: 1.15rem; }
+    .file-meta { margin: 0 0 6px; color: var(--cyan); font: .78rem ui-monospace, SFMono-Regular, Consolas, monospace; letter-spacing: .05em; }
+    .file-info { margin: 0; color: var(--muted); font-size: .92rem; }
+    .download-link { display: inline-flex; align-items: center; gap: 8px; padding: 10px 14px; border: 1px solid #54e6e177; border-radius: 9px; background: #54e6e118; color: var(--cyan); font-size: .9rem; font-weight: 700; text-decoration: none; white-space: nowrap; }
+    .download-link:hover { background: #54e6e12b; }
+    .note { max-width: 850px; margin-top: 22px; color: #8296ad; font-size: .88rem; }
+    footer { padding-top: 24px; padding-bottom: 38px; border-top: 1px solid #ffffff12; color: #73869d; font-size: .85rem; }
+    @media (max-width: 650px) { main { padding-top: 4vh; } .file-card { grid-template-columns: auto 1fr; gap: 14px; } .download-link { grid-column: 1 / -1; justify-content: center; } }
+  </style>
+</head>
+<body>
+  <header><a class="brand" href="index.html"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>Mi mundo digital</a></header>
+  <main>
+    <div class="eyebrow">Proyectos · Robótica</div>
+    <h1>Archivos de <span>robótica.</span></h1>
+    <p class="intro">Descarga los archivos de los proyectos y consulta para qué sirve cada uno. Añadiré aquí los próximos archivos de robótica.</p>
+    <section class="file-list" aria-label="Archivos descargables">
+      <article class="file-card">
+        <div class="file-icon" aria-hidden="true">⌘</div>
+        <div>
+          <h2>Control de servomotor</h2>
+          <p class="file-meta">VAIXELL.UBP · PROYECTO</p>
+          <p class="file-info">Proyecto UBP con secuencias que mueven un servomotor a distintos ángulos. Ábrelo con la aplicación compatible para ver o editar el programa.</p>
+        </div>
+        <a class="download-link" href="vaixell.ubp" download>Descargar <span aria-hidden="true">↓</span></a>
+      </article>
+    </section>
+    <p class="note">Los archivos nuevos de robótica se añadirán aquí con una breve explicación.</p>
+  </main>
+  <footer>Mi mundo digital · Tecnología creativa</footer>
+</body>
+</html>

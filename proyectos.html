@@ -22,6 +22,7 @@
     .intro { max-width: 580px; color: var(--muted); font-size: 1.12rem; }
     .cards { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 18px; margin-top: 42px; }
     .card { position: relative; min-height: 260px; padding: 28px; overflow: hidden; border: 1px solid var(--line); border-radius: 18px; background: linear-gradient(145deg, #111c2c, #0c1421); box-shadow: 0 20px 55px #0003; transition: transform .2s ease, border-color .2s ease; }
+    .card-link { display: block; color: inherit; text-decoration: none; }
     .card:hover { transform: translateY(-4px); border-color: #54e6e16b; }
     .card::after { position: absolute; top: -50px; right: -40px; width: 180px; height: 180px; border: 1px solid #54e6e122; border-radius: 50%; box-shadow: 0 0 0 18px #54e6e108, 0 0 0 38px #54e6e105; content: ""; }
     .project-icon { position: relative; z-index: 1; width: 50px; height: 50px; display: grid; place-items: center; border: 1px solid #54e6e155; border-radius: 14px; background: #54e6e110; color: var(--cyan); font-size: 1.55rem; }
@@ -31,6 +32,7 @@
     .download-link:hover { background: #54e6e12b; }
     .status { position: relative; z-index: 1; display: inline-flex; align-items: center; gap: 8px; color: #a7b9cd; font-size: .82rem; }
     .status::before { width: 7px; height: 7px; border-radius: 50%; background: var(--violet); box-shadow: 0 0 12px var(--violet); content: ""; }
+    .card-action { position: relative; z-index: 1; display: inline-flex; gap: 8px; margin-top: 2px; color: var(--cyan); font-size: .9rem; font-weight: 700; }
     footer { padding-top: 24px; padding-bottom: 38px; border-top: 1px solid #ffffff12; color: #73869d; font-size: .85rem; }
     @media (max-width: 700px) { main { padding-top: 4vh; } .cards { grid-template-columns: 1fr; } .card { min-height: 225px; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition-duration: .01ms !important; } }
@@ -43,12 +45,12 @@
     <h1>Ideas en <span>construcción.</span></h1>
     <p class="intro">Robótica e impresión 3D: proyectos para aprender, probar y crear.</p>
     <section class="cards" aria-label="Proyectos">
-      <article class="card">
+      <a class="card card-link" href="robotica.html">
         <div class="project-icon" aria-hidden="true">⌘</div>
         <h2>Robótica</h2>
-        <p>Proyecto de robótica listo para descargar.</p>
-        <a class="download-link" href="baixell.ubp" download>Descargar archivo <span aria-hidden="true">↓</span></a>
-      </article>
+        <p>Archivos de proyecto, instrucciones y descargas de robótica.</p>
+        <span class="card-action">Ver archivos <span aria-hidden="true">→</span></span>
+      </a>
       <article class="card">
         <div class="project-icon" aria-hidden="true">▦</div>
         <h2>Anycubic Cobra X</h2>
