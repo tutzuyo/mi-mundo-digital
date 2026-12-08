@@ -15,9 +15,9 @@
     header { width: min(1120px, 100%); margin: auto; padding: 26px 6vw; display: flex; justify-content: space-between; align-items: center; gap: 24px; }
     .brand { display: flex; align-items: center; gap: 11px; color: var(--ink); font-weight: 750; letter-spacing: -.03em; text-decoration: none; }
     .brand-mark { width: 30px; height: 30px; display: grid; place-items: center; border: 1px solid #54e6e177; border-radius: 9px; color: var(--cyan); box-shadow: inset 0 0 15px #54e6e120, 0 0 18px #54e6e11a; font-size: .85rem; }
-    nav { display: flex; align-items: center; gap: 26px; flex-wrap: wrap; }
-    nav a { color: var(--muted); font-size: .9rem; text-decoration: none; transition: color .2s ease; }
-    nav a:hover { color: var(--cyan); }
+    nav { display: flex; align-items: center; gap: 10px; flex-wrap: wrap; }
+    nav a { padding: 8px 13px; border: 1px solid #27374c; border-radius: 9px; background: #101a2b9c; color: #c1cede; font-size: .88rem; font-weight: 650; text-decoration: none; transition: color .2s ease, border-color .2s ease, background .2s ease; }
+    nav a:hover { border-color: #54e6e17a; background: #54e6e112; color: var(--cyan); }
     main { width: min(1120px, 100%); margin: auto; padding: 5vh 6vw 10vh; }
     .hero { min-height: 440px; display: grid; grid-template-columns: 1.1fr .9fr; align-items: center; gap: 38px; padding: 5vh 0 8vh; }
     .eyebrow, .section-kicker { color: var(--cyan); font-size: .75rem; font-weight: 750; letter-spacing: .17em; text-transform: uppercase; }
@@ -50,17 +50,19 @@
     .download-link { display: inline-flex; align-items: center; gap: 8px; margin-top: 13px; color: var(--cyan); font-size: .9rem; font-weight: 700; text-decoration: none; }
     .download-link:hover { text-decoration: underline; text-underline-offset: 4px; }
     footer { width: min(1120px, 100%); margin: auto; padding: 24px 6vw 38px; border-top: 1px solid #ffffff12; color: #73869d; font-size: .85rem; }
-    @media (max-width: 760px) { header { align-items: flex-start; flex-direction: column; } nav { gap: 18px; } main { padding-top: 2vh; } .hero { grid-template-columns: 1fr; gap: 28px; padding: 5vh 0 7vh; } .visual { min-height: 250px; } .cards { grid-template-columns: 1fr; } .card { min-height: 155px; } .section-heading { align-items: flex-start; flex-direction: column; } }
+    .email-link { position: relative; z-index: 1; display: inline-flex; margin-top: 13px; color: var(--cyan); font-weight: 700; text-decoration: none; overflow-wrap: anywhere; }
+    .email-link:hover { text-decoration: underline; text-underline-offset: 4px; }
+    @media (max-width: 760px) { header { align-items: flex-start; flex-direction: column; } nav { gap: 8px; } main { padding-top: 2vh; } .hero { grid-template-columns: 1fr; gap: 28px; padding: 5vh 0 7vh; } .visual { min-height: 250px; } .cards { grid-template-columns: 1fr; } .card { min-height: 155px; } .section-heading { align-items: flex-start; flex-direction: column; } }
     @media (prefers-reduced-motion: reduce) { *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; } }
   </style>
 </head>
 <body>
   <header>
     <a class="brand" href="#sobre-mi"><span class="brand-mark" aria-hidden="true">&lt;/&gt;</span>Mi mundo digital</a>
-    <nav aria-label="Navegación principal"><a href="#sobre-mi">Inicio</a><a href="#ideas">Explorar</a><a href="#contacto">Contacto</a></nav>
+    <nav aria-label="Navegación principal"><a href="#sobre-mi">Sobre mí</a><a href="proyectos.html" target="_blank" rel="noopener">Mis proyectos</a><a href="#contacto">Contacto</a></nav>
   </header>
   <main>
-    <section class="hero" id="sobre-mi">
+    <section class="hero" id="inicio">
       <div>
         <div class="eyebrow">Espacio creativo · en línea</div>
         <h1>Ideas que toman <span>forma digital.</span></h1>
@@ -72,9 +74,9 @@
     <section id="ideas" aria-label="Secciones">
       <div class="section-heading"><div><div class="section-kicker">Contenido</div><h2>Explora mi mundo</h2></div><p>Proyectos, ideas y pequeños pasos por el universo digital.</p></div>
       <div class="cards">
-        <article class="card"><div class="card-icon" aria-hidden="true">✳</div><h3>Sobre mí</h3><p>Unas palabras para presentarme y contar qué me mueve.</p></article>
+        <article class="card" id="sobre-mi"><div class="card-icon" aria-hidden="true">✳</div><h3>Sobre mí</h3><p>Soy una persona curiosa que disfruta aprendiendo tecnología y creando proyectos de robótica e impresión 3D para compartir ideas digitales.</p></article>
         <article class="card"><div class="card-icon" aria-hidden="true">◈</div><h3>Mis proyectos</h3><p>Robótica e impresión 3D, reunidas en un mismo espacio.</p><a class="download-link" href="proyectos.html" target="_blank" rel="noopener">Ver proyectos <span aria-hidden="true">↗</span></a></article>
-        <article class="card" id="contacto"><div class="card-icon" aria-hidden="true">↗</div><h3>Contacto</h3><p>Pronto añadiré aquí la mejor forma de encontrarme.</p></article>
+        <article class="card" id="contacto"><div class="card-icon" aria-hidden="true">↗</div><h3>Contacto</h3><p>Escríbeme a:</p><a class="email-link" href="mailto:tutzuyo@gmail.com">tutzuyo@gmail.com</a></article>
       </div>
     </section>
   </main>
